@@ -2,7 +2,7 @@
 
 Videojuego de plataformas 2D hecho con **Godot Engine**. Un caballero recorre un nivel de pixel art recolectando monedas, esquivando slimes enemigos y evitando caer al vacío.
 
-🎬 [Ver el juego en video](Juego_del_caballero/videos/captura.mp4)
+🎬 [Ver el juego en video](videos/Captura.mp4)
 
 ## 🎮 Sobre el juego
 
