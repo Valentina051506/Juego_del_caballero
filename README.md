@@ -4,6 +4,8 @@ Videojuego de plataformas 2D hecho con **Godot Engine**. Un caballero recorre un
 
 🎬 [Ver el juego en video](videos/Captura.mp4)
 
+https://github.com/user-attachments/assets/46f37113-bf9f-4301-b22d-9b2b88d7097f
+
 ## 🎮 Sobre el juego
 
 Proyecto académico en pareja para practicar el desarrollo de videojuegos 2D: movimiento del personaje, animaciones, colisiones, enemigos con comportamiento propio, interfaz y audio. Está basado en el curso [Plataformas 2D con Godot](https://www.youtube.com/playlist?list=PLREdURb87ks2TtpMUiYbgzxr6WC_RsCfs) de la Academia de Videojuegos y fue ampliado con [COMPLETAR: lo que agregaron ustedes, por ejemplo la portada con botones, los enemigos, el reinicio con cámara lenta o el diseño del nivel].
