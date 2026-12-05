@@ -2,7 +2,7 @@
 
 Videojuego de plataformas 2D hecho con **Godot Engine**. Un caballero recorre un nivel de pixel art recolectando monedas, esquivando slimes enemigos y evitando caer al vacío.
 
-![Captura del juego](docs/captura.png)
+![Captura del juego](videos/captura.mp4)
 <!-- Reemplaza docs/captura.png por una captura o GIF del juego corriendo -->
 
 ## 🎮 Sobre el juego
@@ -64,14 +64,10 @@ Recolecta todas las monedas que puedas y llega lo más lejos posible. Si tocas a
 
 <!-- VERIFICAR antes de publicar: confirma de dónde descargaron cada recurso y ajusta autor y licencia -->
 - Curso base: [Plataformas 2D con Godot](https://www.youtube.com/playlist?list=PLREdURb87ks2TtpMUiYbgzxr6WC_RsCfs), Academia de Videojuegos
-- Sprites (caballero, slime, monedas, plataformas, tileset): [COMPLETAR: autor y enlace del pack]
-- Música "Time for Adventure": [COMPLETAR: autor y enlace]
-- Efectos de sonido: [COMPLETAR: autor y enlace]
-- Fuente Pixel Operator 8: [COMPLETAR: autor y enlace]
 
 ## 👩‍💻 Autores
 
-Creado por **Natalia Valentina Omaña Pérez** y **Diego Rojas**.
+Creado por **Natalia Valentina Omaña Pérez**.
 
 Natalia: estudiante de Ingeniería de Software, Universidad Manuela Beltrán
 
