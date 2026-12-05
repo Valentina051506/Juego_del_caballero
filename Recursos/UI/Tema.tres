@@ -1,0 +1,19 @@
+[gd_resource type="Theme" load_steps=6 format=3 uid="uid://cu8qsg7ay0qx2"]
+
+[ext_resource type="FontFile" uid="uid://dx8j0c4uyfyi2" path="res://Recursos/fonts/PixelOperator8-Bold.ttf" id="1_tlyan"]
+[ext_resource type="StyleBox" uid="uid://b37begov6hwe1" path="res://Recursos/UI/BotonDisabled.tres" id="2_o2avf"]
+[ext_resource type="StyleBox" uid="uid://cuwphu32f8lig" path="res://Recursos/UI/BotonHover.tres" id="3_cvhn1"]
+[ext_resource type="StyleBox" uid="uid://db640bxcupxdv" path="res://Recursos/UI/BotonNormal.tres" id="4_psiy8"]
+[ext_resource type="StyleBox" uid="uid://cnut3wktcsufo" path="res://Recursos/UI/BotonPressed.tres" id="5_wnsdn"]
+
+[resource]
+Button/colors/font_color = Color(0, 0, 0, 1)
+Button/colors/font_disabled_color = Color(0.875, 0.875, 0.875, 0.5)
+Button/colors/font_hover_color = Color(0, 0, 0, 1)
+Button/colors/font_pressed_color = Color(0, 0, 0, 1)
+Button/colors/icon_disabled_color = Color(0, 0, 0, 1)
+Button/fonts/font = ExtResource("1_tlyan")
+Button/styles/disabled = ExtResource("2_o2avf")
+Button/styles/hover = ExtResource("3_cvhn1")
+Button/styles/normal = ExtResource("4_psiy8")
+Button/styles/pressed = ExtResource("5_wnsdn")
