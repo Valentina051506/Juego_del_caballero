@@ -2,7 +2,7 @@
 
 Videojuego de plataformas 2D hecho con **Godot Engine**. Un caballero recorre un nivel de pixel art recolectando monedas, esquivando slimes enemigos y evitando caer al vacío.
 
-🎬 [Ver el juego en video]
+🎬 Ver el juego en video
 
 https://github.com/user-attachments/assets/46f37113-bf9f-4301-b22d-9b2b88d7097f
 
